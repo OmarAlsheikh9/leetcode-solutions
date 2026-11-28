@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **20** | 7 | 10 | 3 |
+| **21** | 8 | 10 | 3 |
 
 ---
 
@@ -39,3 +39,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0023 | [Merge k Sorted Lists](./TypeScript/0023-merge-k-sorted-lists.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) |
 | 0025 | [Reverse Nodes in k-Group](./TypeScript/0025-reverse-nodes-in-k-group.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-nodes-in-k-group/) |
 | 0026 | [Remove Duplicates from Sorted Array](./TypeScript/0026-remove-duplicates-from-sorted-array.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
+| 0027 | [Remove Element](./TypeScript/0027-remove-element.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/remove-element/) |
