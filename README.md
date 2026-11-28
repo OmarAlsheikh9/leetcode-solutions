@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **21** | 8 | 10 | 3 |
+| **22** | 9 | 10 | 3 |
 
 ---
 
@@ -40,3 +40,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0025 | [Reverse Nodes in k-Group](./TypeScript/0025-reverse-nodes-in-k-group.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-nodes-in-k-group/) |
 | 0026 | [Remove Duplicates from Sorted Array](./TypeScript/0026-remove-duplicates-from-sorted-array.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) |
 | 0027 | [Remove Element](./TypeScript/0027-remove-element.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/remove-element/) |
+| 0028 | [Find the Index of the First Occurrence in a String](./TypeScript/0028-find-the-index-of-the-first-occurrence-in-a-string.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
