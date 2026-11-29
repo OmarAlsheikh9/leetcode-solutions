@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **25** | 9 | 12 | 4 |
+| **26** | 9 | 13 | 4 |
 
 ---
 
@@ -44,3 +44,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0031 | [Next Permutation](./TypeScript/0031-next-permutation.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/next-permutation/) |
 | 0032 | [Longest Valid Parentheses](./TypeScript/0032-longest-valid-parentheses.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/longest-valid-parentheses/) |
 | 0033 | [Search in Rotated Sorted Array](./TypeScript/0033-search-in-rotated-sorted-array.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
+| 0034 | [Find First and Last Position of Element in Sorted Array](./TypeScript/0034-find-first-and-last-position-of-element-in-sorted-array.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
