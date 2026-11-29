@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **23** | 9 | 11 | 3 |
+| **24** | 9 | 11 | 4 |
 
 ---
 
@@ -42,3 +42,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0027 | [Remove Element](./TypeScript/0027-remove-element.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/remove-element/) |
 | 0028 | [Find the Index of the First Occurrence in a String](./TypeScript/0028-find-the-index-of-the-first-occurrence-in-a-string.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
 | 0031 | [Next Permutation](./TypeScript/0031-next-permutation.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/next-permutation/) |
+| 0032 | [Longest Valid Parentheses](./TypeScript/0032-longest-valid-parentheses.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/longest-valid-parentheses/) |
