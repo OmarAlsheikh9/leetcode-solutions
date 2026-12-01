@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **31** | 10 | 15 | 6 |
+| **32** | 10 | 16 | 6 |
 
 ---
 
@@ -50,3 +50,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0042 | [Trapping Rain Water](./TypeScript/0042-trapping-rain-water.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/trapping-rain-water/) |
 | 0048 | [Rotate Image](./TypeScript/0048-rotate-image.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/rotate-image/) |
 | 0049 | [Group Anagrams](./TypeScript/0049-group-anagrams.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/group-anagrams/) |
+| 0053 | [Maximum Subarray](./TypeScript/0053-maximum-subarray.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/maximum-subarray/) |
