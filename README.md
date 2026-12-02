@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **33** | 10 | 17 | 6 |
+| **34** | 11 | 17 | 6 |
 
 ---
 
@@ -52,3 +52,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0049 | [Group Anagrams](./TypeScript/0049-group-anagrams.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/group-anagrams/) |
 | 0053 | [Maximum Subarray](./TypeScript/0053-maximum-subarray.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/maximum-subarray/) |
 | 0056 | [Merge Intervals](./TypeScript/0056-merge-intervals.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/merge-intervals/) |
+| 0058 | [Length of Last Word](./TypeScript/0058-length-of-last-word.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/length-of-last-word/) |
