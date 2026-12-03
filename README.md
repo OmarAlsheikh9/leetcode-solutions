@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **36** | 13 | 17 | 6 |
+| **37** | 13 | 17 | 7 |
 
 ---
 
@@ -55,3 +55,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0058 | [Length of Last Word](./TypeScript/0058-length-of-last-word.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/length-of-last-word/) |
 | 0066 | [Plus One](./TypeScript/0066-plus-one.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/plus-one/) |
 | 0067 | [Add Binary](./TypeScript/0067-add-binary.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/add-binary/) |
+| 0068 | [Text Justification](./TypeScript/0068-text-justification.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/text-justification/) |
