@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **41** | 14 | 19 | 8 |
+| **42** | 15 | 19 | 8 |
 
 ---
 
@@ -60,3 +60,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0074 | [Search a 2D Matrix](./TypeScript/0074-search-a-2d-matrix.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 0075 | [Sort Colors](./TypeScript/0075-sort-colors.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/sort-colors/) |
 | 0084 | [Largest Rectangle in Histogram](./TypeScript/0084-largest-rectangle-in-histogram.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
+| 0088 | [Merge Sorted Array](./TypeScript/0088-merge-sorted-array.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
