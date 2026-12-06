@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **40** | 14 | 19 | 7 |
+| **41** | 14 | 19 | 8 |
 
 ---
 
@@ -59,3 +59,5 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0070 | [Climbing Stairs](./TypeScript/0070-climbing-stairs.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/climbing-stairs/) |
 | 0074 | [Search a 2D Matrix](./TypeScript/0074-search-a-2d-matrix.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 0075 | [Sort Colors](./TypeScript/0075-sort-colors.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/sort-colors/) |
+| 0084 | [Largest Rectangle in Histogram](./TypeScript/0084-largest-rectangle-in-histogram.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
+| 0084 | [Largest Rectangle in Histogram](./TypeScript/0084-largest-rectangle-in-histogram.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
