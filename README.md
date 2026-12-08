@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **45** | 17 | 20 | 8 |
+| **46** | 17 | 21 | 8 |
 
 ---
 
@@ -64,3 +64,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0094 | [Binary Tree Inorder Traversal](./TypeScript/0094-binary-tree-inorder-traversal.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
 | 0098 | [Validate Binary Search Tree](./TypeScript/0098-validate-binary-search-tree.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/validate-binary-search-tree/) |
 | 0100 | [Same Tree](./TypeScript/0100-same-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/same-tree/) |
+| 0102 | [Binary Tree Level Order Traversal](./TypeScript/0102-binary-tree-level-order-traversal.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/binary-tree-level-order-traversal/) |
