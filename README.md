@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **43** | 16 | 19 | 8 |
+| **44** | 16 | 20 | 8 |
 
 ---
 
@@ -62,3 +62,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0084 | [Largest Rectangle in Histogram](./TypeScript/0084-largest-rectangle-in-histogram.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/) |
 | 0088 | [Merge Sorted Array](./TypeScript/0088-merge-sorted-array.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/merge-sorted-array/) |
 | 0094 | [Binary Tree Inorder Traversal](./TypeScript/0094-binary-tree-inorder-traversal.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/binary-tree-inorder-traversal/) |
+| 0098 | [Validate Binary Search Tree](./TypeScript/0098-validate-binary-search-tree.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/validate-binary-search-tree/) |
