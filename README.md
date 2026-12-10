@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **50** | 19 | 23 | 8 |
+| **51** | 20 | 23 | 8 |
 
 ---
 
@@ -69,3 +69,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0104 | [Maximum Depth of Binary Tree](./TypeScript/0104-maximum-depth-of-binary-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/) |
 | 0110 | [Balanced Binary Tree](./TypeScript/0110-balanced-binary-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/balanced-binary-tree/) |
 | 0114 | [Flatten Binary Tree to Linked List](./TypeScript/0114-flatten-binary-tree-to-linked-list.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) |
+| 0121 | [Best Time to Buy and Sell Stock](./TypeScript/0121-best-time-to-buy-and-sell-stock.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
