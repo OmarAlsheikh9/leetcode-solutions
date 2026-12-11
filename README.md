@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **52** | 21 | 23 | 8 |
+| **53** | 21 | 24 | 8 |
 
 ---
 
@@ -71,3 +71,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0114 | [Flatten Binary Tree to Linked List](./TypeScript/0114-flatten-binary-tree-to-linked-list.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) |
 | 0121 | [Best Time to Buy and Sell Stock](./TypeScript/0121-best-time-to-buy-and-sell-stock.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
 | 0125 | [Valid Palindrome](./TypeScript/0125-valid-palindrome.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/valid-palindrome/) |
+| 0128 | [Longest Consecutive Sequence](./TypeScript/0128-longest-consecutive-sequence.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) |
