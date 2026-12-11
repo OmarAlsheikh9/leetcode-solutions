@@ -18,3 +18,10 @@ declare class Node {
     children: Node[];
     constructor(val?: number, children?: Node[]);
 }
+
+declare class _Node {
+    val: number;
+    next: _Node | null;
+    random: _Node | null;
+    constructor(val?: number, next?: _Node, random?: _Node);
+}

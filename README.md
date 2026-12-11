@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **54** | 22 | 24 | 8 |
+| **55** | 22 | 25 | 8 |
 
 ---
 
@@ -73,3 +73,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0125 | [Valid Palindrome](./TypeScript/0125-valid-palindrome.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/valid-palindrome/) |
 | 0128 | [Longest Consecutive Sequence](./TypeScript/0128-longest-consecutive-sequence.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/longest-consecutive-sequence/) |
 | 0136 | [Single Number](./TypeScript/0136-single-number.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/single-number/) |
+| 0138 | [Copy List with Random Pointer](./TypeScript/0138-copy-list-with-random-pointer.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) |
