@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **56** | 23 | 25 | 8 |
+| **57** | 23 | 26 | 8 |
 
 ---
 
@@ -75,3 +75,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0136 | [Single Number](./TypeScript/0136-single-number.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/single-number/) |
 | 0138 | [Copy List with Random Pointer](./TypeScript/0138-copy-list-with-random-pointer.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/copy-list-with-random-pointer/) |
 | 0141 | [Linked List Cycle](./TypeScript/0141-linked-list-cycle.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) |
+| 0143 | [Reorder List](./TypeScript/0143-reorder-list.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/reorder-list/) |
