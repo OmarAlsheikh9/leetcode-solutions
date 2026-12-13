@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **58** | 23 | 27 | 8 |
+| **59** | 23 | 28 | 8 |
 
 ---
 
@@ -77,3 +77,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0141 | [Linked List Cycle](./TypeScript/0141-linked-list-cycle.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/linked-list-cycle/) |
 | 0143 | [Reorder List](./TypeScript/0143-reorder-list.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/reorder-list/) |
 | 0148 | [Sort List](./TypeScript/0148-sort-list.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/sort-list/) |
+| 0150 | [Evaluate Reverse Polish Notation](./TypeScript/0150-evaluate-reverse-polish-notation.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/evaluate-reverse-polish-notation/) |
