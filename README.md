@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **61** | 23 | 30 | 8 |
+| **62** | 23 | 31 | 8 |
 
 ---
 
@@ -80,3 +80,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0150 | [Evaluate Reverse Polish Notation](./TypeScript/0150-evaluate-reverse-polish-notation.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/evaluate-reverse-polish-notation/) |
 | 0151 | [Reverse Words in a String](./TypeScript/0151-reverse-words-in-a-string.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-words-in-a-string/) |
 | 0153 | [Find Minimum in Rotated Sorted Array](./TypeScript/0153-find-minimum-in-rotated-sorted-array.ts) | Medium | 3 Solutions | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
+| 0155 | [Min Stack](./TypeScript/0155-min-stack.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/min-stack/) |
