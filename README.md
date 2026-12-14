@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **62** | 23 | 31 | 8 |
+| **63** | 23 | 32 | 8 |
 
 ---
 
@@ -81,3 +81,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0151 | [Reverse Words in a String](./TypeScript/0151-reverse-words-in-a-string.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-words-in-a-string/) |
 | 0153 | [Find Minimum in Rotated Sorted Array](./TypeScript/0153-find-minimum-in-rotated-sorted-array.ts) | Medium | 3 Solutions | [LeetCode](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
 | 0155 | [Min Stack](./TypeScript/0155-min-stack.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/min-stack/) |
+| 0162 | [Find Peak Element](./TypeScript/0162-find-peak-element.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/find-peak-element/) |
