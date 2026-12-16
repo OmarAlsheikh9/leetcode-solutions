@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **65** | 24 | 33 | 8 |
+| **66** | 24 | 34 | 8 |
 
 ---
 
@@ -84,3 +84,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0162 | [Find Peak Element](./TypeScript/0162-find-peak-element.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/find-peak-element/) |
 | 0167 | [Two Sum II - Input Array Is Sorted](./TypeScript/0167-two-sum-ii-input-array-is-sorted.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 | 0169 | [Majority Element](./TypeScript/0169-majority-element.ts) | Easy | 3 Solutions | [LeetCode](https://leetcode.com/problems/majority-element/) |
+| 0179 | [Largest Number](./TypeScript/0179-largest-number.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/largest-number/) |
