@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **69** | 26 | 35 | 8 |
+| **70** | 27 | 35 | 8 |
 
 ---
 
@@ -88,3 +88,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0199 | [Binary Tree Right Side View](./TypeScript/0199-binary-tree-right-side-view.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/binary-tree-right-side-view/) |
 | 0202 | [Happy Number](./TypeScript/0202-happy-number.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/happy-number/) |
 | 0205 | [Isomorphic Strings](./TypeScript/0205-isomorphic-strings.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/isomorphic-strings/) |
+| 0206 | [Reverse Linked List](./TypeScript/0206-reverse-linked-list.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) |
