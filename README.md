@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **72** | 27 | 37 | 8 |
+| **73** | 28 | 37 | 8 |
 
 ---
 
@@ -91,3 +91,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0206 | [Reverse Linked List](./TypeScript/0206-reverse-linked-list.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) |
 | 0209 | [Minimum Size Subarray Sum](./TypeScript/0209-minimum-size-subarray-sum.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/) |
 | 0215 | [Kth Largest Element in an Array](./TypeScript/0215-kth-largest-element-in-an-array.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
+| 0217 | [Contains Duplicate](./TypeScript/0217-contains-duplicate.ts) | Easy | 3 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate/) |
