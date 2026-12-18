@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **70** | 27 | 35 | 8 |
+| **71** | 27 | 36 | 8 |
 
 ---
 
@@ -89,3 +89,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0202 | [Happy Number](./TypeScript/0202-happy-number.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/happy-number/) |
 | 0205 | [Isomorphic Strings](./TypeScript/0205-isomorphic-strings.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/isomorphic-strings/) |
 | 0206 | [Reverse Linked List](./TypeScript/0206-reverse-linked-list.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/reverse-linked-list/) |
+| 0209 | [Minimum Size Subarray Sum](./TypeScript/0209-minimum-size-subarray-sum.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/) |
