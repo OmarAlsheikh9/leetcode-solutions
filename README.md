@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **74** | 29 | 37 | 8 |
+| **75** | 30 | 37 | 8 |
 
 ---
 
@@ -93,3 +93,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0215 | [Kth Largest Element in an Array](./TypeScript/0215-kth-largest-element-in-an-array.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
 | 0217 | [Contains Duplicate](./TypeScript/0217-contains-duplicate.ts) | Easy | 3 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate/) |
 | 0219 | [Contains Duplicate II](./TypeScript/0219-contains-duplicate-ii.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate-ii/) |
+| 0225 | [Implement Stack using Queues](./TypeScript/0225-implement-stack-using-queues.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/implement-stack-using-queues/) |
