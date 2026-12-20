@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **73** | 28 | 37 | 8 |
+| **74** | 29 | 37 | 8 |
 
 ---
 
@@ -92,3 +92,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0209 | [Minimum Size Subarray Sum](./TypeScript/0209-minimum-size-subarray-sum.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/minimum-size-subarray-sum/) |
 | 0215 | [Kth Largest Element in an Array](./TypeScript/0215-kth-largest-element-in-an-array.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/kth-largest-element-in-an-array/) |
 | 0217 | [Contains Duplicate](./TypeScript/0217-contains-duplicate.ts) | Easy | 3 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate/) |
+| 0219 | [Contains Duplicate II](./TypeScript/0219-contains-duplicate-ii.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate-ii/) |
