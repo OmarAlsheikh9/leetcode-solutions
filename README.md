@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **75** | 30 | 37 | 8 |
+| **76** | 31 | 37 | 8 |
 
 ---
 
@@ -94,3 +94,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0217 | [Contains Duplicate](./TypeScript/0217-contains-duplicate.ts) | Easy | 3 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate/) |
 | 0219 | [Contains Duplicate II](./TypeScript/0219-contains-duplicate-ii.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate-ii/) |
 | 0225 | [Implement Stack using Queues](./TypeScript/0225-implement-stack-using-queues.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/implement-stack-using-queues/) |
+| 0226 | [Invert Binary Tree](./TypeScript/0226-invert-binary-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
