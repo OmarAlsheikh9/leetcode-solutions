@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **76** | 31 | 37 | 8 |
+| **77** | 31 | 38 | 8 |
 
 ---
 
@@ -95,3 +95,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0219 | [Contains Duplicate II](./TypeScript/0219-contains-duplicate-ii.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/contains-duplicate-ii/) |
 | 0225 | [Implement Stack using Queues](./TypeScript/0225-implement-stack-using-queues.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/implement-stack-using-queues/) |
 | 0226 | [Invert Binary Tree](./TypeScript/0226-invert-binary-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
+| 0230 | [Kth Smallest Element in a BST](./TypeScript/0230-kth-smallest-element-in-a-bst.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) |
