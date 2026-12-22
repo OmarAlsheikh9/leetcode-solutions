@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **78** | 32 | 38 | 8 |
+| **79** | 33 | 38 | 8 |
 
 ---
 
@@ -97,3 +97,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0226 | [Invert Binary Tree](./TypeScript/0226-invert-binary-tree.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/invert-binary-tree/) |
 | 0230 | [Kth Smallest Element in a BST](./TypeScript/0230-kth-smallest-element-in-a-bst.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) |
 | 0231 | [Power of Two](./TypeScript/0231-power-of-two.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/power-of-two/) |
+| 0232 | [Implement Queue using Stacks](./TypeScript/0232-implement-queue-using-stacks.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/implement-queue-using-stacks/) |
