@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **80** | 34 | 38 | 8 |
+| **81** | 34 | 39 | 8 |
 
 ---
 
@@ -99,3 +99,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0231 | [Power of Two](./TypeScript/0231-power-of-two.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/power-of-two/) |
 | 0232 | [Implement Queue using Stacks](./TypeScript/0232-implement-queue-using-stacks.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/implement-queue-using-stacks/) |
 | 0234 | [Palindrome Linked List](./TypeScript/0234-palindrome-linked-list.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) |
+| 0235 | [Lowest Common Ancestor of a Binary Search Tree](./TypeScript/0235-lowest-common-ancestor-of-a-binary-search-tree.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) |
