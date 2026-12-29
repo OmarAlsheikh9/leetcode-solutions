@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **81** | 34 | 39 | 8 |
+| **82** | 34 | 40 | 8 |
 
 ---
 
@@ -100,3 +100,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0232 | [Implement Queue using Stacks](./TypeScript/0232-implement-queue-using-stacks.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/implement-queue-using-stacks/) |
 | 0234 | [Palindrome Linked List](./TypeScript/0234-palindrome-linked-list.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/palindrome-linked-list/) |
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](./TypeScript/0235-lowest-common-ancestor-of-a-binary-search-tree.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) |
+| 0238 | [Product of Array Except Self](./TypeScript/0238-product-of-array-except-self.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) |
