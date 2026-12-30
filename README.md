@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **83** | 34 | 40 | 9 |
+| **84** | 34 | 41 | 9 |
 
 ---
 
@@ -102,3 +102,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0235 | [Lowest Common Ancestor of a Binary Search Tree](./TypeScript/0235-lowest-common-ancestor-of-a-binary-search-tree.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) |
 | 0238 | [Product of Array Except Self](./TypeScript/0238-product-of-array-except-self.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/product-of-array-except-self/) |
 | 0239 | [Sliding Window Maximum](./TypeScript/0239-sliding-window-maximum.ts) | Hard | 1 Solution | [LeetCode](https://leetcode.com/problems/sliding-window-maximum/) |
+| 0240 | [Search a 2D Matrix II](./TypeScript/0240-search-a-2d-matrix-ii.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/) |
