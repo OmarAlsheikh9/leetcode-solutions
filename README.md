@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **86** | 36 | 41 | 9 |
+| **87** | 37 | 41 | 9 |
 
 ---
 
@@ -105,3 +105,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0240 | [Search a 2D Matrix II](./TypeScript/0240-search-a-2d-matrix-ii.ts) | Medium | 2 Solutions | [LeetCode](https://leetcode.com/problems/search-a-2d-matrix-ii/) |
 | 0242 | [Valid Anagram](./TypeScript/0242-valid-anagram.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/valid-anagram/) |
 | 0268 | [Missing Number](./TypeScript/0268-missing-number.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/missing-number/) |
+| 0278 | [First Bad Version](./TypeScript/0278-first-bad-version.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/first-bad-version/) |
