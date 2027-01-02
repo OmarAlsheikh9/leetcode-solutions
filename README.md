@@ -11,7 +11,7 @@ Personal repository of LeetCode problems solved in TypeScript.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **88** | 38 | 41 | 9 |
+| **89** | 38 | 42 | 9 |
 
 ---
 
@@ -107,3 +107,4 @@ Personal repository of LeetCode problems solved in TypeScript.
 | 0268 | [Missing Number](./TypeScript/0268-missing-number.ts) | Easy | 2 Solutions | [LeetCode](https://leetcode.com/problems/missing-number/) |
 | 0278 | [First Bad Version](./TypeScript/0278-first-bad-version.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/first-bad-version/) |
 | 0283 | [Move Zeroes](./TypeScript/0283-move-zeroes.ts) | Easy | 1 Solution | [LeetCode](https://leetcode.com/problems/move-zeroes/) |
+| 0287 | [Find the Duplicate Number](./TypeScript/0287-find-the-duplicate-number.ts) | Medium | 1 Solution | [LeetCode](https://leetcode.com/problems/find-the-duplicate-number/) |
